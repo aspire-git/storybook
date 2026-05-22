@@ -23,6 +23,8 @@ export const EXISTING_RESOLUTIONS = new Set([
   'playwright',
   'playwright-core',
   'react',
+  'rxjs',
+  'type-fest',
   'react-joyride/type-fest',
   'typescript',
 ]);
