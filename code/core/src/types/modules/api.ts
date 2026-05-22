@@ -95,6 +95,13 @@ export interface API_Layout {
   showToolbar: boolean;
 }
 
+export interface API_LayoutOptions extends Partial<API_Layout> {
+  showPanel?: boolean;
+  showSidebar?: boolean;
+  // Note: `showToolbar` is intentionally not declared here — it already comes
+  // from Partial<API_Layout> as the underlying layout field.
+}
+
 export interface API_LayoutCustomisations {
   showPanel?: (state: State, defaultValue: boolean) => boolean | undefined;
   showSidebar?: (state: State, defaultValue: boolean) => boolean | undefined;
